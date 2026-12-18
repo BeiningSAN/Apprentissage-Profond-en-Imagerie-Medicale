@@ -20,6 +20,10 @@ la qualité de la segmentation et la calibration des probabilités.
 - Dice
 - Dice + Entropie croisée (DiceCE)
 
+### Exemple de segmentation
+
+![Segmentation de la rate](segmentation.png)
+
 ## 2. Données
 
 Le jeu de données Task09_Spleen provient du
@@ -47,6 +51,10 @@ les fuites de données.
 - Inférence par fenêtre glissante avec pondération gaussienne
 - Post-traitement par conservation de la plus grande composante connexe
 
+### Courbes d'entraînement et de validation
+
+![Courbes d'entraînement](entrainement.png)
+
 ## 4. Résultats sur l'ensemble de validation
 
 | Fonction de coût | Dice avant | Dice après | HD95 avant (mm) | HD95 après (mm) |
@@ -57,6 +65,13 @@ les fuites de données.
 
 Le modèle DiceCE avec post-traitement obtient les meilleurs
 résultats parmi les trois modèles étudiés dans cette comparaison.
+
+### Effet du post-traitement
+
+![Effet du post-traitement](post-traitement.png)
+
+La conservation de la plus grande composante connexe
+permet de supprimer les faux positifs isolés.
 
 ## 5. Résultats sur l'ensemble de test
 
@@ -85,5 +100,8 @@ avec 2 000 tirages sur les 9 patients.
 
 | Fichier | Description |
 |---|---|
-| `TP2_Segmentation_Beining_SAN.ipynb` | Notebook complet du projet |
-| `split_patients.csv` | Répartition des patients |
+| [TP2_Segmentation_Beining_SAN.ipynb](TP2_Segmentation_Beining_SAN.ipynb) | Notebook complet du projet |
+| [split_patients.csv](split_patients.csv) | Répartition des patients |
+| [segmentation.png](segmentation.png) | Exemple de segmentation |
+| [entrainement.png](entrainement.png) | Courbes d'entraînement et de validation |
+| [post-traitement.png](post-traitement.png) | Effet du post-traitement |
