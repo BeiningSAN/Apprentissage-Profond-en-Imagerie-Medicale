@@ -105,3 +105,4 @@ avec 2 000 tirages sur les 9 patients.
 | [segmentation.png](segmentation.png) | Exemple de segmentation |
 | [entrainement.png](entrainement.png) | Courbes d'entraînement et de validation |
 | [post-traitement.png](post-traitement.png) | Effet du post-traitement |
+
